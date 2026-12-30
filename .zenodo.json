@@ -1,0 +1,25 @@
+{
+  "title": "Retinal OCTA Vessel Segmentation Agreement Metrics",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Ionescu, Cristian-Norbert",
+      "orcid": "0009-0006-4460-3673",
+      "affiliation": "Doctoral School, George Emil Palade University of Medicine, Pharmacy, Science and Technology of Târgu Mureș, Târgu Mureș, Romania"
+    }
+  ],
+  "description": "<p>This Python code compares aligned binary vessel masks from retinal optical coherence tomography angiography (OCTA). It calculates Dice, centreline Dice (clDice) and signed differences in vessel area fraction. It summarises model–reader and interreader agreement separately for each eye and vascular layer.</p><p>Companion code for the manuscript <em>Retinal Neural and Microvascular Characteristics in Neuro-Otology: A Comparative Oculomics Study with AI-Assisted Vessel Segmentation</em>, prepared for submission to <em>Diagnostics</em> (MDPI).</p><p>This release contains evaluation functions, a synthetic example and tests. It does not include patient data, clinical images, study masks, model weights, training or inference code, or the annotation software.</p><p>If you use these metrics in your research, please cite this software release.</p>",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "language": "eng",
+  "keywords": [
+    "Optical coherence tomography angiography",
+    "OCTA",
+    "Retinal vessel segmentation",
+    "Interobserver agreement",
+    "Dice coefficient",
+    "clDice",
+    "Oculomics"
+  ]
+}

@@ -6,3 +6,5 @@
 !/example.py
 !/requirements.txt
 !/test_metrics.py
+!/.zenodo.json
+!/LICENSE
