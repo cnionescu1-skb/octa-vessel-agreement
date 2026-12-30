@@ -1,0 +1,8 @@
+# Default deny. Inspect the staged files before every public release.
+*
+!/.gitignore
+!/README.md
+!/octa_metrics.py
+!/example.py
+!/requirements.txt
+!/test_metrics.py
